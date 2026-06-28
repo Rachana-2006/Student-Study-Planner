@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Study Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="container">
+        <h1>📚 Student Study Planner</h1>
+        <button id="darkModeBtn" aria-label="Toggle Dark Mode">🌙 Dark Mode</button>
+    </header>
+
+    <main class="container">
+        <section class="form-section">
+            <h2>Add New Task</h2>
+            <div class="form">
+                <label for="taskInput" class="visually-hidden">Enter Task</label>
+                <input type="text" id="taskInput" placeholder="Enter Task" aria-required="true">
+
+                <label for="priority" class="visually-hidden">Task Priority</label>
+                <select id="priority" aria-label="Select Task Priority">
+                    <option value="High">High Priority</option>
+                    <option value="Medium">Medium Priority</option>
+                    <option value="Low">Low Priority</option>
+                </select>
+
+                <label for="dueDate" class="visually-hidden">Due Date</label>
+                <input type="date" id="dueDate" aria-label="Select Due Date">
+
+                <button id="addTaskBtn">Add Task</button>
+            </div>
+        </section>
+
+        <section class="search-section">
+            <label for="searchInput" class="visually-hidden">Search Tasks</label>
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search Tasks"
+                aria-label="Search Tasks">
+        </section>
+
+        <section class="filters-section">
+            <h2>Filter Tasks</h2>
+            <div class="filters">
+                <button id="allFilter" aria-pressed="true">All</button>
+                <button id="pendingFilter">Pending</button>
+                <button id="completedFilter">Completed</button>
+            </div>
+        </section>
+
+        <section class="task-list-section">
+            <h2>Your Tasks</h2>
+            <ul id="taskList"></ul>
+        </section>
+    </main>
+
+    <footer class="container">
+        <p>&copy; 2023 Student Study Planner</p>
+    </footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
